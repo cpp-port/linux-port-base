@@ -1,12 +1,12 @@
 [submodule "stb"]
 	path = stb
-	url = https://github.com/cpp-port/stb.git
+	url = ../../cpp-port/stb
 	branch = main
 [submodule "unac"]
 	path = unac
-	url = https://github.com/cpp-port/unac.git
+	url = ../../cpp-port/unac
 	branch = main
 [submodule "zlib"]
 	path = zlib
-	url = https://github.com/cpp-port/zlib.git
+	url = ../../cpp-port/zlib.git
 	branch = main
